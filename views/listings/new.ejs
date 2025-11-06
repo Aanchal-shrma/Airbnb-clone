@@ -1,0 +1,57 @@
+<% layout("/layouts/boilerPlate") %>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2">
+    <form action="/Listings" method="POST" novalidate class="needs-validation" enctype="multipart/form-data">
+        <div class="mb-3">
+            <br>
+            <br><br>
+        <label for="title" class="form-label">Title</label>
+        <input type="text" name="listing[title]" class="form-control" placeholder="enter title" required />
+        <div class="invalid-feedback">Title is required</div>
+        </div>
+        <br>
+
+        <div class="mb-3">
+        <label for="image" class="form-label">upload listing image</label>
+        <input name="listing[image]" type="file" class="form-control" required
+        />
+        </div>
+        <br>
+        <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea name="listing[description]" class="form-control" id="des" placeholder="enter your description" required></textarea>
+        <div class="invalid-feedback">Description is required</div>
+        </div>
+        <br>
+
+        <div class="row">
+        <div class="mb-3 col-md-4">
+        <label for="price" class="form-label">Price</label>
+        <input type="" name="listing[price]" class="form-control" placeholder="enter price" required>
+        <div class="invalid-feedback">price is required</div>
+        </div>
+        <br>
+
+        <div class="mb-3 col-md-8">
+        <label for="location" class="form-label">Location</label>
+        <input type="text" name="listing[location]" class="form-control" placeholder="enter location" required>
+        <div class="invalid-feedback">Location is required</div>
+        </div>
+        </div>
+        <br>
+
+        <div class="mb-3">
+
+        <label for="country" class="form-label">Country</label>
+        <input type="text" name="listing[country]" class="form-control" placeholder="enter country" required>
+        <div class="invalid-feedback">country is required</div>
+        </div>
+        <br>
+        <br>
+
+        <button class="btn btn-danger mb-5">create new list</button>
+    </form>
+</body>
+</div>
+</div>

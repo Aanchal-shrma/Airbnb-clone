@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    flex-direction: column;
+    /* width: 100vh; */
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+.navbar {
+    height: 5rem;
+}
+.navbar-brand{
+    color: red !important;
+}
+.f-info{
+    background-color: rgba(128, 128, 128, 0.468);
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.f-info-links{
+    text-decoration: none !important;
+}
+.f-info-links:hover{
+    opacity: 0.8;
+}
+.listing-card{
+    border: none !important;
+    color: black;
+    /* margin-bottom: 2rem; */
+}
+.show-card{
+    border: none !important;
+}
+.card-img{
+    border-radius: 1rem !important;
+}
+.card-image{
+    height: 40vh !important;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 2rem;
+}
+.right-nav{
+    margin-left: auto;
+}
+
